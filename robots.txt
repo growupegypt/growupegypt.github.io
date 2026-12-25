@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
 
-Host: https://growup-demo-eg.github.io
-Sitemap: https://growup-demo-eg.github.io/sitemap.xml
+Host: https://growupegypt.github.io
+Sitemap: https://growupegypt.github.io/sitemap.xml
